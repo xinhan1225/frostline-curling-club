@@ -1,7 +1,12 @@
 # Frostline Curling Club
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/xinhan1225/frostline-curling-club/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/xinhan1225/frostline-curling-club/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 An original curling game built for make.fun's "Make the best curling game" bounty
 ($100 USDC, 50 paid places, entries close 2027-01-04 21:25 UTC).
+Bounty page: https://make.fun/bounty/best-curling-game-20261228-2125
 
 One static page, no libraries, no network requests: Canvas 2D rendering and
 WebAudio-synthesised sounds. Open `game/index.html` in a desktop browser and play
